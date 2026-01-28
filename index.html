@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link />
+
+    <title>Sto studiando Javascript ciao</title>
+
+    <script>
+      //array. è un oggetto con al suo interno una lista di valori.
+      // si istanzia con le parentesi quadre = []
+     
+    /*var message = "Hello"
+    var myName = "Annie"
+    var parola = "precipitevolissimevolmente"
+
+    var nomeInserito = prompt("Inserisci il tuo nome: " );
+    console.log(nomeInserito);
+    
+    primaLettera = nomeInserito.slice(0,1);
+    primaLetteraMaiusc = primaLettera.toUpperCase()
+    console.log(primaLetteraMaiusc);
+    restoDelNome = nomeInserito.slice(1, nomeInserito.length); 
+    console.log(restoDelNome);
+    nomeMaiusc = primaLetteraMaiusc + restoDelNome.toLowerCase();
+
+    alert("Ciao "+nomeMaiusc)
+
+    
+    console.log("La parola "+ parola+ "ha "+parola.length+" lettere"); */
+     
+    
+   
+    /*var tweet = prompt("il tuo primo tweet");
+      
+      if (tweet.length < 141) {
+        alert("ecco il tuo tweet: '"+tweet+"': "+tweet.length+" caratteri")
+      } else {
+        console.error(tweet.slice(0, 141)+" "+tweet.length+": TROPPI CARATTERI.Hai ecceduto il limite di "+(tweet.length - 140) +" caratteri")
+
+      }*/
+
+      
+
+      let anni = [1997, 2017, 2019, 2020, 2024];
+      let citta = ["Trento", "Venezia", "Lisbona", "Milano", "Torino"];
+      //       0,         1,          2,         3,       4
+
+      let myFamily = ["Annie","Mary","Beppe","Fede","Urania", "Rinaldo"]; 
+      console.log(myFamily);
+
+      console.log(anni[0]);
+      console.log(anni[2]); // mostra in console l'elemento dell'array numero 2,
+      // partendo però da zero, quindi il terzo elemento.
+
+      console.log(anni.length); //indica la lunghezza dell'array anni,
+      // ovvero quanti elementi ci sono al suo interno
+      console.log(citta);
+
+      // ciclo for applicato all'array, che fa scorrere tutti gli elementi dell'array
+      // dal primo all'ultimo, singolarmente
+
+      for (i = 0; i < citta.length; i++) {
+        console.log(citta[i]);
+      }
+
+      // il metodo .split() separa in base al parametro in parentesi
+      // serve per passare DA STRINGA ==> AD ARRAY.
+
+      let siblings = "Annalisa,Marialaura,Giuseppe,Federico";
+      let data = siblings.split(",");
+      console.log(data);
+
+      for (i = 0; i < data.length; i++) {
+        console.log(data[i]); 
+      }
+
+      // il metodo .join() è il contrario di .split()
+      // DA ARRAY A ==> STRINGA
+      // serve a creare una stringa a partire da un array.
+      // il parametro in parentesi è quello che separa gli elementi
+      // dell'array una volta trasformati in stringa
+
+      let siblingsss = ["Annalisa", "Marialaura", "Giuseppe", "Federico"];
+      let stringa = siblingsss.join("-");
+      console.log(stringa);
+
+      let fratelli = ["Annalisa", "Marialaura", "Giuseppe", "Federico"];
+      fratelli.push("Giovanna"); //aggiunge quest'ULTIMO elemento in coda
+      fratelli.pop(); // toglie l'ultimo elemento dalla coda
+      fratelli.join("$$$$") 
+      console.log(fratelli.join('-----') );
+
+      let frutta = ["Mandarini", "Fragole", "Mango", "Pesche"];
+      frutta.shift(); // shift toglie il PRIMO elemento dell'array
+      console.log(frutta);
+
+      frutta.unshift("Ciliegia"); //unshift aggiunge l'elemento in parentesi come PRIMO elemento dell'array
+      console.log(frutta);
+
+      // IF ELSE STATEMENT. si usa con una sola condizione
+
+      let nome = "Giangiorgio";
+      let eta = 28;
+
+      if (nome == "Annie") {
+        console.log("ciao " + nome);
+      } else {
+        console.log("ciao persona anonima");
+      }
+
+      // ELSE IF STATEMENT invece consente di avere più condizioni alternative
+
+      if (nome == "Annie") {
+        console.log("ciao " + nome);
+      } else if (nome == "José") {
+        console.log("ciao " + nome);
+      } else if (nome == "Giovanna") {
+        console.log("ciao " + nome);
+      } else {
+        //else condizione finale, se nessuno degli altri statement è stato validato
+        console.log("ciao utente non registrato");
+      }
+
+      if (eta != 27) {
+        console.log("ok");
+      } else {
+        console.log("non ok");
+      }
+
+      // operatori di comparazione
+      // < minore, > maggiore, <= minore uguale, >= maggiore uguale
+      // == uguale a prescindere dal tipo di dato
+      // != diverso da
+      // === uguale ANCHE il tipo di dato. string e numero uguali vengono letti diversamente
+
+      if (eta < 30) {
+        if (eta % 2 == 0) {
+          console.log("numeri pari");
+        } else {
+          console.log("numeri dispari");
+        }
+      }
+
+      let numero = 8;
+      
+      if (numero < 30 && numero % 2 == 0) {
+        // && significa 'and', compara ENTRAMBE le caratteristiche.
+        console.log("requisiti rispettati"); // se ENTRAMBE le condizioni combaciano allora outputta il primo console.log,
+      } else {
+        console.log("ERRORE"); // altrimenti, anche se solo una non combacia, outputta il secondo
+      }
+
+      if (numero < 20 || numero % 2 == 0) {
+        // per dire 'or' si usa ||
+        console.log("almeno un requisito soddisfatto"); // esegue il primo output se ALMENO una condizione
+      } else {
+        // viene rispettata
+        console.log("nessun requisito soddisfatto");
+      }
+
+      let isOnline = false;
+
+      if (!isOnline) {
+        // per dire not si usa !, e si usa per verificare che
+        console.log("non è online"); // LA NEGAZIONE SIA VERA, verifica se la negazione è vera o falsa
+      } else {
+        console.log("è online");
+      }
+
+      let name = "Annieee";
+
+      switch (
+        name //si pone la condizione iniziale, che è il nome nella variabile passata
+      ) {
+        case "Annie":
+          console.log("Ciao Annie"); // se il nome è annie, passa questo ouput
+          break;
+        case "José":
+          console.log("Ciao José");
+          break;
+        case "Mary":
+          console.log("Ciao Mary");
+          break;
+        default: // se la variabile non rispetta
+          console.log("Non so il tuo nome"); // allora passa questo output
+
+          // TERNARY OPERATOR è una condizione dentro alla variabile
+
+          let number = 5; //vero          // falso
+          let x = number > 18 ? "Maggiorenne" : "Minorenne"; // il numero è maggiore di 18? se sì, passa il primo, se no passa il secondo
+
+          let isGiovi = "Annie" && "Mary";
+          let cao = isGiovi == "Annie" ? "YES GIOVI" : "NOT GIOVI";
+
+          console.log(x);
+          console.log(cao);
+
+          for (let i = 0; i < anni.length; i++) {
+            if (anni[i] == 2017) {
+              break;
+            }
+            console.log(anni[i + 2]);
+          }
+      }
+
+    pesoBuild = [veryEasy = 1, easy = 3, medium = 6.5, complex = 15];
+    pesoArk = [veryEasy = 1, easy = 2, medium = 4, complex = 8];
+    pesoContingency = [veryEasy = 1.15, easy = 1.0, medium = 1.0, complex = 1.0];
+
+    function calcoloBuild() {
+        const risultatoBuild = []
+        for (let i = 0; i < pesoBuild.length; i++) {
+          risultatoBuild.push(pesoBuild[i] * pesoContingency[i]);
+        }
+        console.log(risultatoBuild);
+        return risultatoBuild;
+      } 
+      
+      calcoloBuild();
+
+
+    function calcoloArk() {
+        const risultatoArk = pesoArk.map((i) => i * pesoContingency[i])
+        console.log(risultatoArk)
+    }
+
+    calcoloArk();
+
+  
+
+    </script>
+  </head>
+  <body>
+    <h1>Studio JS</h1>
+    <button>xxx</button>
+
+      <input type="text">
+    
+    <p></p>
+  </body>
+</html>

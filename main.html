@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI</title>
+  </head>
+  <body>
+    <h1>BMI CALCULATOR</h1>
+
+    <p>hellooo....</p>
+
+    <script>
+      /*//Create your function below this line.
+
+
+*/
+
+      // who is paying? My solution
+
+      function whoIsPaying() {
+        const people = [
+          "Angela",
+          "Annie",
+          "Giangiorgio",
+          "Donatella",
+          "Federico",
+          "Mary",
+          "Beppe",
+          "Urania",
+          "Rinaldo",
+        ];
+        var randomPerson = people[Math.floor(Math.random() * people.length)];
+
+        return randomPerson + " is going to pay!";
+      }
+
+      whoIsPaying();
+
+      // fizzbuzz my solution
+
+      function fizzBuzz() {
+        for (i = 1; i <= 100; i++) {
+          console.log(i);
+          if (i % 3 === 0) {
+            return console.log("Fizz");
+          } else if (i % 5 === 0) {
+            return console.log("Buzz");
+          } else if (i % 15 === 0) {
+            return console.log("FizzBuzz");
+          }
+        }
+      }
+      // MY SOLUTION IMPROVED
+      var output = [];
+      var count = 1;
+
+      function fizzBuzzFinal() {
+        for (count = 1; count < 101; count++) {
+          output.push(count);
+          if (count % 3 === 0 && count % 5 === 0) {
+            output.pop(count);
+            output.push("FizzBuzz");
+          } else if (count % 3 === 0) {
+            output.pop(count);
+            output.push("Fizz");
+          } else if (count % 5 === 0) {
+            output.pop(count);
+            output.push("Buzz");
+          }
+        }
+
+        console.log(output);
+      }
+
+      fizzBuzz();
+
+      // CALCOLO ANNI BISESTILI
+      function leapYear(year) {
+        console.log(year + " we're testing ");
+        if (year % 4 === 0) {
+          if (year % 100 === 0) {
+            if (year % 500 === 0) {
+              return console.log(year + " is a Leap year");
+            }
+          } else {
+            return console.log(year + " is a Leap year");
+          }
+        } else {
+          return console.log(year + " is NOT a Leap year");
+        }
+      }
+
+      leapYear(1997);
+      //The first parameter should be the weight and the second should be the height.
+
+      /* If my weight is 65Kg and my height is 1.8m, I should be able to call your function like this:
+
+var bmi = bmiCalculator(65, 1.8); 
+
+bmi should equal 20 when it's rounded to the nearest whole number.*/
+
+      function BMICalc(weight, height) {
+        let bmi = weight / (height * height);
+        return bmi;
+      }
+
+      var bmi = BMICalc(78, 1.75);
+
+      console.log("Risultato: " + bmi);
+
+      function lifeInWeeks(age) {
+        // my solution
+
+        console.log("you age is: " + age);
+        let ageInWeeks = age * 52;
+        console.log("you have lived " + ageInWeeks + " weeks");
+
+        let oldAge = 90;
+
+        let oldAgeInWeeks = oldAge * 52;
+        console.log(
+          "le settimane che hai a disposizione se vivrai fino 90 anni sono: " +
+            oldAgeInWeeks
+        );
+
+        let weeksLeft = oldAgeInWeeks - ageInWeeks;
+
+        console.log("you have " + weeksLeft + " weeks left");
+      }
+
+      lifeInWeeks(21);
+
+      function howMuchLeft(age) {
+        // angela's solution
+
+        let yearsLeft = 90 - age;
+        let daysLeft = yearsLeft * 365;
+        let weeksLeft = yearsLeft * 52;
+        let monthsLeft = yearsLeft * 12;
+
+        console.log("You are now " + age);
+        console.log(
+          "you have " +
+            daysLeft +
+            "  days, " +
+            weeksLeft +
+            "  weeks, " +
+            monthsLeft +
+            " months, and " +
+            yearsLeft +
+            " years left"
+        );
+      }
+
+      howMuchLeft(26);
+    </script>
+  </body>
+</html>
